@@ -15,7 +15,7 @@ If you've never contributed to splinter before, this is the perfect chance for y
 
 ## How to contribute
 
- * Choose an issue
+ * Choose an [issue](http://github.com/cobrateam/splinter/issues)
  * Create a fork
  * Send a pull request
 
