@@ -27,9 +27,9 @@ If you've never contributed to splinter before, this is the perfect chance for y
 
 ### In person (Curitiba, Brazil -- at UFPR PythonBrasil 2010)
 
- * Andrews Medina
- * Igor Sobreira
+ * Andrews Medina (andrewsmedia)
+ * Igor Sobreira (igors)
 
 ### Online
 
-Add your name below, in alphabetical order by first name
+ * Diógenes (diofeher)
