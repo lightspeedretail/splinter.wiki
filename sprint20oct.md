@@ -1,7 +1,7 @@
 # October 2010 splinter sprint (pythonbrasil 2010)
 
-We held a splinter sprint on Thursday, Oct. 20, 2010, with contributors from all over the world.
-Many sprinters kept working over the weekend as well. 
+We'll hold a splinter sprint on Thurstay, Oct. 20, 2010, with contributors from all over the world.
+Many sprinters will be working over the weekend as well.
 
 The rest of this page contains the original sprint introduction.
 
@@ -15,22 +15,21 @@ If you've never contributed to splinter before, this is the perfect chance for y
 
 ## How to contribute
 
- * Choice a issue
+ * Choose an issue
  * Create a fork
- * Request a pull request
+ * Send a pull request
 
 ## Preparing for the sprint
 
- * Get an [http://en.wikipedia.org/wiki/Internet_Relay_Chat IRC] client, so that you can join us in the channel [irc://irc.freenode.net/cobrateam #cobrateam] on Freenode.
+ * Get a [http://en.wikipedia.org/wiki/Internet_Relay_Chat IRC] client, so that you can join us in the channel [irc://irc.freenode.net/cobrateam #cobrateam] on Freenode.
 
 ## Attendees
 
-## In person (Curitiba, Brazil -- at UFPR PythonBrasil 2010)
+### In person (Curitiba, Brazil -- at UFPR PythonBrasil 2010)
 
  * Andrews Medina
+ * Igor Sobreira
 
 ### Online
 
-Add your name below, in alphabetical order by first name:
-
- * Diógenes A. Fernandes Hermínio (diofeher)
+Add your name below, in alphabetical order by first name
