@@ -1,11 +1,11 @@
 # October 2010 splinter sprint (pythonbrasil 2010)
 
-We'll hold a splinter sprint on Thurstay, Oct. 20, 2010, with contributors from all over the world.
+We are holding a splinter sprint on Thurstay, Oct. 21, 2010, with contributors from all over the world.
 Many sprinters will be working over the weekend as well.
 
 The rest of this page contains the original sprint introduction.
 
-## What is a sprint?
+## What is a splinter sprint?
 
 Basically, a splinter sprint is an excuse for people to focus their undivided attention, for a set time frame, on improving splinter. It's a focused, scheduled effort to fix bugs, add new features and improve documentation.
 
@@ -30,6 +30,7 @@ If you've never contributed to splinter before, this is the perfect chance for y
  * Andrews Medina (andrewsmedia)
  * Igor Sobreira (igors)
  * Flávio Ribeiro (flavioribeiro)
+ * Hugo Lopes Tavares (hugobr)
 
 ### Online
 
