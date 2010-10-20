@@ -29,6 +29,7 @@ If you've never contributed to splinter before, this is the perfect chance for y
 
  * Andrews Medina (andrewsmedia)
  * Igor Sobreira (igors)
+ * Flávio Ribeiro (flavioribeiro)
 
 ### Online
 
