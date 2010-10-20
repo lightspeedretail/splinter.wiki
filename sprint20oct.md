@@ -31,5 +31,6 @@ If you've never contributed to splinter before, this is the perfect chance for y
 
 ### Online
 
-Add your name below, in alphabetical order by first name
+Add your name below, in alphabetical order by first name:
+
 Diógenes A. Fernandes Hermínio (diofeher)
