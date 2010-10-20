@@ -1,6 +1,6 @@
 # October 2010 splinter sprint (pythonbrasil 2010)
 
-We held a splinter sprint on Thurstay, Oct. 20, 2010, with contributors from all over the world.
+We held a splinter sprint on Thursday, Oct. 20, 2010, with contributors from all over the world.
 Many sprinters kept working over the weekend as well. 
 
 The rest of this page contains the original sprint introduction.
@@ -32,3 +32,4 @@ If you've never contributed to splinter before, this is the perfect chance for y
 ### Online
 
 Add your name below, in alphabetical order by first name
+Diógenes A. Fernandes Hermínio (diofeher)
