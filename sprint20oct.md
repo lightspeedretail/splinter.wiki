@@ -21,7 +21,7 @@ If you've never contributed to splinter before, this is the perfect chance for y
 
 ## Preparing for the sprint
 
- * Get a (IRC)[[http://en.wikipedia.org/wiki/Internet_Relay_Chat]] client, so that you can join us in the channel [[irc://irc.freenode.net/cobrateam #cobrateam]] on Freenode.
+ * Get a (IRC)[http://en.wikipedia.org/wiki/Internet_Relay_Chat] client, so that you can join us in the channel [[irc://irc.freenode.net/cobrateam #cobrateam]] on Freenode.
 
 ## Attendees
 
