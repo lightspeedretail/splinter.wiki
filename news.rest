@@ -37,6 +37,8 @@ using index
 ::
 
 	browser.find_by_name('name')[1]
+	
+A web page should be only one id per page. Then find_by_id().all() method return always a list with one element.
 
 what's new in splinter 0.0.1?
 ================================
