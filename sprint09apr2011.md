@@ -27,10 +27,11 @@ If you've never contributed to splinter before, this is the perfect chance for y
 
 ### In person (Rio de Janeiro, Brazil -- at andrew's house or flisol)
 
- * Andrews Medina (andrewsmedia)
+ * Andrews Medina (andrewsmedina)
  * Francisco Souza (franciscosouza)
  * Tarsis Azevedo (tarsis)
 
 ### Online
 
-* Put your name here
+ * Diógenes Fernandes (@diofeher)
+ * Put your name here
