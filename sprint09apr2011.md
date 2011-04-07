@@ -28,6 +28,7 @@ If you've never contributed to splinter before, this is the perfect chance for y
 ### In person (Rio de Janeiro, Brazil -- at andrew's house or flisol)
 
  * Andrews Medina (andrewsmedia)
+ * Francisco Souza (franciscosouza)
 
 ### Online
 
