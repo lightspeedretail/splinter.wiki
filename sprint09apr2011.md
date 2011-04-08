@@ -18,6 +18,7 @@ If you've never contributed to splinter before, this is the perfect chance for y
  * Choose an [issue](http://github.com/cobrateam/splinter/issues)
  * Create a fork
  * Send a pull request
+ * Remember: all new features should be well tested and documented. An issue can't be closed if there isn't docs for the solution code.
 
 ## Preparing for the sprint
 
