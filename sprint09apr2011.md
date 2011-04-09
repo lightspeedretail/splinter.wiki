@@ -35,4 +35,5 @@ If you've never contributed to splinter before, this is the perfect chance for y
 ### Online
 
  * Diógenes Fernandes (@diofeher)
+ * Douglas Camata (@douglascamata)
  * Put your name here
