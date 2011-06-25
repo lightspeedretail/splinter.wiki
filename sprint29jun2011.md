@@ -35,4 +35,5 @@ If you've never contributed to splinter before, this is the perfect chance for y
 ### Online
 
  * Francisco Souza (franciscosouza) - 06/29 and 06/30
+ * Flavia Missi (flaviamissi)
  * Put your name here
