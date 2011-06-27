@@ -31,6 +31,7 @@ If you've never contributed to splinter before, this is the perfect chance for y
  * Andrews Medina (andrewsmedina)
  * Francisco Souza (franciscosouza) - 07/01 and 07/02
  * Diogenes Fernandes (diofeher)
+ * Tarsis Azevedo (tarsis)
 
 ### Online
 
