@@ -29,13 +29,14 @@ If you've never contributed to splinter before, this is the perfect chance for y
 ### In person (Porto Alegre, Brazil -- at fisl)
 
  * Andrews Medina (andrewsmedina)
- * Francisco Souza (franciscosouza) - 07/01 and 07/02
  * Diogenes Fernandes (diofeher)
- * Tarsis Azevedo (tarsis)
+ * Francisco Souza (franciscosouza) - 07/01 and 07/02
  * Rafael Carício (rafaelcaricio)
+ * Tarsis Azevedo (tarsis)
+ * Put your name here
 
 ### Online
 
- * Francisco Souza (franciscosouza) - 06/29 and 06/30
  * Flavia Missi (flaviamissi)
+ * Francisco Souza (franciscosouza) - 06/29 and 06/30
  * Put your name here
