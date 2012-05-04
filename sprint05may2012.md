@@ -32,6 +32,7 @@ If you've never contributed to splinter before, this is the perfect chance for y
  * Francisco Souza ([fsouza](/fsouza))
  * Mayza de Oliveira ([mayzaoliveira](/mayzaoliveira))
  * Bernardo B. Marques ([bernardofire](/bernardofire))
+ * Douglas Camata ([douglascamata](/douglascamata))
 
 ### Online
 
