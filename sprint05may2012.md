@@ -22,15 +22,15 @@ If you've never contributed to splinter before, this is the perfect chance for y
 
 ## Preparing for the sprint
 
- * Get a [IRC](http://en.wikipedia.org/wiki/Internet_Relay_Chat) client, so that you can join us in the channel [#cobrateam](irc://irc.freenode.net/cobrateam #cobrateam) on Freenode.
+ * Get an [IRC](http://en.wikipedia.org/wiki/Internet_Relay_Chat) client, so that you can join us in the channel [#cobrateam](irc://irc.freenode.net/cobrateam #cobrateam) on Freenode.
 
 ## Attendees
 
 ### In person (cachoeiro de itapemirin, Brazil -- at dev in cachu)
 
- * Andrews Medina (@andrewsmedina)
- * Francisco Souza (@fsouza)
- * Mayza de Oliveira (@ mayzaoliveira)
+ * Andrews Medina ([andrewsmedina](/andrewsmedina))
+ * Francisco Souza ([fsouza](/fsouza))
+ * Mayza de Oliveira ([mayzaoliveira](/mayzaoliveira))
 
 ### Online
 
