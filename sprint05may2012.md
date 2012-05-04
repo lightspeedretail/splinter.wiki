@@ -28,9 +28,9 @@ If you've never contributed to splinter before, this is the perfect chance for y
 
 ### In person (cachoeiro de itapemirin, Brazil -- at dev in cachu)
 
- * Andrews Medina (andrewsmedina)
- * Francisco Souza (franciscosouza)
- * Mayza de Oliveira
+ * Andrews Medina (@andrewsmedina)
+ * Francisco Souza (@fsouza)
+ * Mayza de Oliveira (@ mayzaoliveira)
 
 ### Online
 
