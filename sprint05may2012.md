@@ -31,6 +31,7 @@ If you've never contributed to splinter before, this is the perfect chance for y
  * Andrews Medina ([andrewsmedina](/andrewsmedina))
  * Francisco Souza ([fsouza](/fsouza))
  * Mayza de Oliveira ([mayzaoliveira](/mayzaoliveira))
+ * Bernardo B. Marques ([bernardofire](/bernardofire))
 
 ### Online
 
